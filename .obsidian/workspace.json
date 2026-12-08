@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8985c380eed62b49",
+        "id": "f4f707028d875228",
         "type": "tabs",
         "children": [
           {
-            "id": "51f37a55451df35c",
+            "id": "4c14700b41b7a1ad",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -181,12 +181,12 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "remotely-save:Remotely Save": false
+      "bases:Create new base": false
     }
   },
-  "active": "51f37a55451df35c",
+  "active": "0d98f1bd5cb5b613",
   "lastOpenFiles": [
+    "OPAL/OPAL-PROMPTS/OPAL CONFIG.md",
     "OPAL/OPAL-PROMPTS/AGENTS/AGENTS.MD - OPAL-LOOK.md",
     "file:C:/Users/patri/Downloads/AGENTS (4).md",
     "OPAL/OPAL-PROMPTS/AGENTS/AGENTS.MD - OPAL-LOOK-YOLO.md",
@@ -217,7 +217,6 @@
     "file:C:/Users/patri/Downloads/AGENTS.MD - OPAL-LISTEN.md",
     "OPAL/OPAL-PROMPTS/AGENTS/AGENTS.MD - OPAL-BUS.md",
     "file:C:/Users/patri/Downloads/AGENTS-opal-bus.md",
-    "file:C:/Users/patri/Downloads/AGENTS.md",
     "Untitled.canvas",
     "Untitled.base",
     "OPAL/OPAL-PROMPTS",
